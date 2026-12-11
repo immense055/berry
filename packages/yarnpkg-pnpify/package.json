@@ -9,7 +9,7 @@
     "@yarnpkg/fslib": "workspace:^2.0.0-rc.17",
     "chalk": "^3.0.0",
     "comment-json": "^2.2.0",
-    "cross-spawn": "6.0.5"
+    "cross-spawn": "6.0.8"
   },
   "devDependencies": {
     "@types/chalk": "2.2.0",
